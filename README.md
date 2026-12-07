@@ -84,17 +84,6 @@ and modern frontend technologies.
 Contributing to an Odoo-based school ERP solution designed
 to streamline academic and administrative operations.
 
-Key contributions:
-
-- Teacher Diary dashboard development
-- Lesson Plan Management
-- Assigned Subjects and Syllabus Tracking
-- Homework and Assignments
-- Timetable integration
-- Automated demo-data generation
-- OWL frontend development
-- Backend debugging and module testing
-
 ### 🏥 NX ClinicOS
 
 Contributing to healthcare ERP customization, recipient
